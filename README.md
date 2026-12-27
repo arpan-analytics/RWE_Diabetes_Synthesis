@@ -1,5 +1,5 @@
 # RWE_Diabetes_Synthesis
-Project Objective  To transform published observational data from systematic reviews into a decision-ready analytical tool that allows clinical stakeholders to explore treatment effect sizes, evaluate study quality, and identify research gaps without manually parsing dense literature tables. 
+Project Objective:  To transform published observational data from systematic reviews into a decision-ready analytical tool that allows clinical stakeholders to explore treatment effect sizes, evaluate study quality, and identify research gaps without manually parsing dense literature tables. 
 Technical Implementation
 
     Data Sourcing & Preparation: Extracted observational study data from PubMed Central systematic reviews (PMC12417164 and PMC12686040) and standardised the datasets in Microsoft Excel.
